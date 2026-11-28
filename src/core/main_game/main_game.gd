@@ -8,8 +8,8 @@ enum GameState { TYPING, DIALOG, ENDING }
 enum Keys { NONE, LEFT, RIGHT }
 
 const ENDING_SCREEN = preload("uid://djf06t30qkb5k")
-const DIALOG_FINISHED: Color = Color("#468232")
-const DIALOG_WRITING: Color = Color("#819796")
+const DIALOG_FINISHED: Color = Color("#75a743")
+const DIALOG_WRITING: Color = Color("#202e37")
 
 @export var max_polyphony: int = 2
 
@@ -22,7 +22,7 @@ var selected_dialog_block: int = 0
 var dialog_dict: Dictionary = {}
 var is_waiting: bool = false
 
-@onready var dialog_box_node: PanelContainer = $DialogBox
+@onready var dialog_box_node: Sprite2D = $DialogBox
 @onready var dialog_label_node: Monitor = %DialogLabel
 @onready var monitor_text_node: Monitor = %MonitorText
 @onready var keyboard_click: AudioStreamPlayer = $KeyboardClick

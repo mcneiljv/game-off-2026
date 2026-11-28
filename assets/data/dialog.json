@@ -1,18 +1,254 @@
 [
   {
     "type": "dialog",
-    "text": "[color=red]Lorem ipsum[/color] dolor sit amet, consectetuer adipiscing elit."
-  },
-  {
-    "type": "typing",
-    "text": "Donec quam felis, ultricies nec, pellentesque eu, pretium quis, sem."
-  },
-  {
-    "type": "typing",
-    "text": "In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo."
+    "text": "Ugh... Working late again. And on a Friday no less!"
   },
   {
     "type": "dialog",
-    "text": "This is some wacky text that I'm adding to test the JSON."
-  }
+    "text": "I've just gotta get this bug sorted, then I can go home and get some much needed sleep."
+  },
+  {
+    "type": "dialog",
+    "text": "This is so unfair. Everyone else left hours ago, even my boss."
+  },
+  { "type": "dialog", "text": "I also haven't eaten since noon..." },
+  {
+    "type": "dialog",
+    "text": "But there's no way around it, I have to get this code submitted tonight or I'll risk getting fired."
+  },
+  {
+    "type": "typing",
+    "text": "// fix: crash on empty cart\nfunction getTotal(cart) {\n  if (!cart) return 0;\n  return cart.items.length;\n}"
+  },
+  {
+    "type": "dialog",
+    "text": "Man, these app breaking bugs keep cropping up more and more. It's almost like we should focus on fixing tech debt instead of shoving in \"Exciting New Features\"."
+  },
+  { "type": "dialog", "text": "Yeah, right. Like that'll ever happen." },
+  {
+    "type": "typing",
+    "text": "// TODO: pay down tech debt\n// ticket open since 2019\nlet techDebt = Infinity;\n\nfunction shipFeature(f) {\n  techDebt += 1;\n}"
+  },
+  {
+    "type": "typing",
+    "text": "def get_session(user):\n    # leverage existing auth\n    if user is None:\n        return None\n    return user.session"
+  },
+  {
+    "type": "typing",
+    "text": "const MAX_RETRIES = 3;\nlet attempts = 0;\n\nasync function save(order) {\n  attempts++;\n  return await api.post(order);\n}",
+    "sound": "MonsterTension1",
+    "closeness": 0.15,
+    "delay": 3.0
+  },
+  { "type": "dialog", "text": "What the hell was that?!" },
+  { "type": "dialog", "text": "..." },
+  {
+    "type": "dialog",
+    "text": "I guess it could just be the building settling... Weird."
+  },
+  { "type": "dialog", "text": "I just wanna get this done and go home." },
+  {
+    "type": "typing",
+    "text": "// ship now, circle back later\nconst hotfix = (bug) => {\n  bug.status = 'resolved';\n  return bug;\n};"
+  },
+  {
+    "type": "dialog",
+    "text": "Boss: Hey Finley, I just wanted to touch base. Where are we at on that bug fix?",
+    "sound": "MobileBuzz",
+    "closeness": 0.6
+  },
+  {
+    "type": "dialog",
+    "text": "Ha! \"We\". As if she's here working on this crap with me."
+  },
+  {
+    "type": "dialog",
+    "text": "You: Hey Karen! I should be finished up within the hour. Sorry for the delay!"
+  },
+  {
+    "type": "dialog",
+    "text": "Boss: Alright, just let me know when you're finished. It's critical that we get this fix deployed tonight.",
+    "sound": "MobileBuzz",
+    "closeness": 0.6
+  },
+  { "type": "dialog", "text": "You: Can do!" },
+  {
+    "type": "typing",
+    "text": "<div class='dashboard'>\n  <h1>Synergy Metrics</h1>\n  <p>Moving the needle daily.</p>\n</div>\n<!-- low-hanging fruit -->"
+  },
+  {
+    "type": "typing",
+    "text": "let bandwidth = 100;\n\nwhile (deadline > now) {\n  bandwidth--;\n}\n// bandwidth: 3\n// that can't be right",
+    "sound": "MonsterTension2",
+    "closeness": 0.35,
+    "delay": 3.0
+  },
+  {
+    "type": "dialog",
+    "text": "What the...?! There's that strange sound again."
+  },
+  {
+    "type": "dialog",
+    "text": "You know, it's probably just one of my co-workers playing a prank on me. Everyone knows I'm here late again."
+  },
+  {
+    "type": "dialog",
+    "text": "Very funny, knock it off! I'm just trying to finish my code so I can leave this damn desk."
+  },
+  { "type": "dialog", "text": "Assholes." },
+  {
+    "type": "typing",
+    "text": "// probably a prank\n// Dave does this all the time\nif (coworker.isHiding()) {\n  coworker.lol();\n}\n// ...Dave went home at 5"
+  },
+  {
+    "type": "typing",
+    "text": "try {\n  submit(fix);\n} catch (err) {\n  // paradigm shift, probably\n  // or the pipes\n  retry();\n}"
+  },
+  {
+    "type": "dialog",
+    "text": "Spouse: Hey Fin, I thought you'd be home already. Where are you?",
+    "sound": "MobileBuzz",
+    "closeness": 0.6
+  },
+  {
+    "type": "dialog",
+    "text": "You: Sorry, I forgot to text you. I'm working late again. :/"
+  },
+  {
+    "type": "dialog",
+    "text": "Spouse: Again?! This is getting ridiculous. It's Friday night.",
+    "sound": "MobileBuzz",
+    "closeness": 0.6
+  },
+  {
+    "type": "dialog",
+    "text": "You: I know, but my boss is counting on me to get this bug fixed today. Should be home in a bit."
+  },
+  {
+    "type": "dialog",
+    "text": "Spouse: You said that last time... You haven't been sleeping. I'm worried about your mental health.",
+    "sound": "MobileBuzz",
+    "closeness": 0.6
+  },
+  {
+    "type": "dialog",
+    "text": "You: I promise I'll get some sleep this weekend. I just really have to get this done."
+  },
+  {
+    "type": "dialog",
+    "text": "Spouse: Ugh. Fine. Just text me when you're leaving the office.",
+    "sound": "MobileBuzz",
+    "closeness": 0.6
+  },
+  {
+    "type": "dialog",
+    "text": "My partner is right. I have been working the graveyard shift a lot lately."
+  },
+  {
+    "type": "dialog",
+    "text": "Wait. Is it really even the graveyard shift if I've been here since 9AM?"
+  },
+  {
+    "type": "dialog",
+    "text": "Oh boy... I just realized how tired I am. Not sure how long I can keep burning the midnight oil."
+  },
+  {
+    "type": "dialog",
+    "text": "I'll just make a quick cup of coffee and get back to it.",
+    "sound": "CoffeePour",
+    "closeness": 0.8
+  },
+  { "type": "dialog", "text": "Alright, now back to this damn bug." },
+  {
+    "type": "typing",
+    "text": "git commit -m 'almost done'\ngit commit -m 'almost done'\ngit commit -m 'almost done'\n# how long have I been here\n# 9AM. it is 11PM. wait"
+  },
+  {
+    "type": "typing",
+    "text": "let sleep = 0;\nlet coffee = 0;\n\nwhile (bug.exists) {\n  coffee++;\n  sleep--;\n}\n// sleep is negative now"
+  },
+  {
+    "type": "typing",
+    "text": "function whoIsThere() {\n  return null;\n}\nwhoIsThere();\nwhoIsThere();\n// null. it keeps returning null\n// something keeps returning",
+    "sound": "MonsterTension3",
+    "closeness": 0.6,
+    "delay": 3.0
+  },
+  { "type": "dialog", "text": "Okay, what the actual hell is happening?!..." },
+  { "type": "dialog", "text": "Now that I think about it..." },
+  {
+    "type": "dialog",
+    "text": "This can't be my co-workers messing with me. The whole building is locked up, and I would've heard them use their keycards to come in."
+  },
+  {
+    "type": "dialog",
+    "text": "I'm probably just hearing things. I've been running on coffee for days. I just wanna be home man..."
+  },
+  { "type": "dialog", "text": "But I'm so close to cranking this out." },
+  {
+    "type": "dialog",
+    "text": "I can't get fired now. The job market is terrible... And I can't go through 10 rounds of coding interviews."
+  },
+  {
+    "type": "dialog",
+    "text": "Just gotta keep drinking this coffee and press on."
+  },
+  {
+    "type": "typing",
+    "text": "if (building.isLocked()) {\n  // keycards beep when they enter\n  // I never heard a beep\n  console.log('alone');\n}\n// then who is making those sounds"
+  },
+  {
+    "type": "typing",
+    "text": "while (true) {\n  work();\n  // don't look at the door\n  // it's just a door\n  work();\n}"
+  },
+  {
+    "type": "typing",
+    "text": "<h1>Q4 Disruptive Innovation</h1>\n<p>We must move faster.</p>\n<p>It moves faster.</p>\n<button>Touch Base</button>\n<!-- it is closer -->"
+  },
+  {
+    "type": "dialog",
+    "text": "There. Now I just have to do some minor cleanup, push this code and I'm home-free. HAHA! Home. Home. Home."
+  },
+  {
+    "type": "typing",
+    "text": "// last cleanup pass\nremoveUnusedImports();\nrunTests();\n// 41 passing\n// 1 failing: 'behind me'\n// just a flaky test"
+  },
+  {
+    "type": "typing",
+    "text": "// it is in the room\n// I can hear it breathing\n// in sync with my typing\n// so I will keep typing\nkeepTyping();\nkeepTyping();",
+    "sound": "MonsterTension4",
+    "closeness": 0.85,
+    "delay": 3.0
+  },
+  { "type": "dialog", "text": "WOW!" },
+  { "type": "dialog", "text": "I have to be going crazy!" },
+  { "type": "dialog", "text": "Is that sound getting CLOSER?! HAHAHA!" },
+  { "type": "dialog", "text": "Am I just paranoid???!!!" },
+  { "type": "dialog", "text": "I... I just have to push THIS CODE." },
+  {
+    "type": "dialog",
+    "text": "I can't stop now. I can never STOP!! code code cOde CoDE codE CODEEEEE!!!!"
+  },
+  {
+    "type": "typing",
+    "text": "git blame notes.txt\n// author: unknown\n// last edited: just now\n// contents: 'keep typing'\n// I did not write that"
+  },
+  {
+    "type": "typing",
+    "text": "if (behind(me)) {\n  // do not turn around\n  // do not turn around\n  // do not turn around\n  typeFaster();\n}\nsubmit("
+  },
+  {
+    "type": "typing",
+    "text": "// ALMOST DONE\n// ALMOST DONE\n// ALMOST DEAD\n\ngit push origin main --for",
+    "sound": "MonsterTension5",
+    "closeness": 1.0,
+    "delay": 3.0
+  },
+  {
+    "type": "dialog",
+    "text": "Boss: Just circling back. It's getting late and I have to go to sleep soon. Have you submitted your code yet?",
+    "sound": "MobileBuzz",
+    "closeness": 0.6
+  },
+  { "type": "dialog", "text": "[color=red]You: Yes boss. :)[/color]" }
 ]

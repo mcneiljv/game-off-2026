@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://cxjlk5w0ky4vn"]
+
+[ext_resource type="Script" uid="uid://byftfmchinnm6" path="res://src/core/main_game/instructions.gd" id="1_ax0lk"]
+[ext_resource type="FontFile" uid="uid://cx7rbf4rfsf3m" path="res://assets/fonts/RubikIso-Regular.ttf" id="2_ax0lk"]
+[ext_resource type="FontFile" uid="uid://1psixc77vck8" path="res://assets/fonts/FrancoisOne-Regular.ttf" id="3_hws34"]
+
+[node name="Instructions" type="Node" unique_id=858088301]
+script = ExtResource("1_ax0lk")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=642251133]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="BackgroundColor" type="ColorRect" parent="VBoxContainer" unique_id=1827914875]
+custom_minimum_size = Vector2(480, 270)
+layout_mode = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Title" type="Label" parent="VBoxContainer/BackgroundColor" unique_id=2119968035]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 21.0
+offset_right = 481.0
+offset_bottom = 45.0
+theme_override_fonts/font = ExtResource("2_ax0lk")
+theme_override_font_sizes/font_size = 20
+text = "How To Play"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Instructions" type="RichTextLabel" parent="VBoxContainer/BackgroundColor" unique_id=589961979]
+layout_mode = 0
+offset_left = 68.0
+offset_top = 74.0
+offset_right = 418.0
+offset_bottom = 200.0
+theme_override_fonts/normal_font = ExtResource("3_hws34")
+theme_override_font_sizes/normal_font_size = 12
+bbcode_enabled = true
+text = "Dialog
+[indent][font_size={10}]Press either Shift key to progress.[/font_size][/indent]
+
+Typing
+[indent][font_size={10}]Alternate between Left Shift and Right Shift to write your code. The next key to press glows on the keyboard. Pressing the same key twice won't work.[/font_size][/indent]"
+fit_content = true
+
+[node name="PressStart" type="Label" parent="VBoxContainer/BackgroundColor" unique_id=56477728]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -127.0
+offset_top = -49.0
+offset_right = 131.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("3_hws34")
+theme_override_font_sizes/font_size = 12
+text = "CLICK TO PROCEED
+"
+horizontal_alignment = 1
+vertical_alignment = 2
+metadata/_edit_use_anchors_ = true

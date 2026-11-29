@@ -25,6 +25,7 @@
 [ext_resource type="Script" uid="uid://cykcovfx0ebal" path="res://src/core/main_game/key_hint.gd" id="11_qp306"]
 [ext_resource type="AudioStream" uid="uid://cjk5oirvgdeki" path="res://assets/audio/coffee-pour.mp3" id="13_drj1i"]
 [ext_resource type="Script" uid="uid://1hnfah7fpp5c" path="res://src/core/main_game/coffee_pour.gd" id="21_grr58"]
+[ext_resource type="AudioStream" uid="uid://bqv4m4pxc71bw" path="res://assets/audio/terrifying-creature-feeding.wav" id="24_nj47t"]
 
 [node name="MainGame" type="Node" unique_id=1457933192]
 process_mode = 3
@@ -206,6 +207,11 @@ script = ExtResource("7_4i5e7")
 
 [node name="MonsterTension5" type="AudioStreamPlayer" parent="." unique_id=1271175137]
 stream = ExtResource("10_1um3w")
+bus = &"Monster"
+script = ExtResource("7_4i5e7")
+
+[node name="MonsterEating" type="AudioStreamPlayer" parent="." unique_id=623618680]
+stream = ExtResource("24_nj47t")
 bus = &"Monster"
 script = ExtResource("7_4i5e7")
 

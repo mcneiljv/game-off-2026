@@ -245,5 +245,10 @@
     "sound": "MobileBuzz",
     "closeness": 0.6
   },
-  { "type": "dialog", "text": "[color=red]You: Yes boss. :)[/color]" }
+  {
+    "type": "dialog",
+    "text": "[color=red]You: Yes boss. :)[/color]",
+    "sound": "MonsterEating",
+    "closeness": 1.0
+  }
 ]

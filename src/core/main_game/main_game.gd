@@ -118,7 +118,6 @@ func _play_block_sound() -> void:
 		return
 	var sound_path: String = dialog_dict.get("sound")
 	var closeness: float = dialog_dict.get("closeness", 0.4)
-	var delay: float = dialog_dict.get("delay", 0.0)
 
 	var sfx_audio_node: SFXAudio = get_node_or_null(sound_path)
 	if not sfx_audio_node:
@@ -126,8 +125,9 @@ func _play_block_sound() -> void:
 		return
 
 	is_waiting = true
-	if delay > 0.0:
-		await get_tree().create_timer(delay).timeout
+	if current_game_state == GameState.TYPING:
+		while not _current_selected_node().play_linked_sfx:
+			await get_tree().process_frame
 	sfx_audio_node.play_at_closeness(closeness)
 	if sfx_audio_node.playing:
 		await sfx_audio_node.finished

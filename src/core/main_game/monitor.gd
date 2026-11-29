@@ -10,6 +10,7 @@ signal text_fully_built
 var char_counter: float = 0.0
 var is_text_populated: bool = false
 var text_speed_bonus: int = 0
+var play_linked_sfx: bool = false
 
 
 # Called when the node enters the scene tree for the first time.
@@ -33,6 +34,8 @@ func _increment_character_count() -> void:
 func advance_reveal(_key) -> void:
 	if is_text_populated:
 		return
+	if get_total_character_count() - visible_characters < 20 and not play_linked_sfx:
+		play_linked_sfx = true
 	if auto_reveal:
 		if visible_characters > 0 and text_speed_bonus == 0:
 			text_speed_bonus = 100
@@ -48,6 +51,7 @@ func change_text_block(text_str: String) -> void:
 	text = text_str
 	visible_characters = 0
 	is_text_populated = false
+	play_linked_sfx = false
 
 
 func show_invalid_key_press() -> void:

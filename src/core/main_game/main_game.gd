@@ -153,9 +153,6 @@ func _text_finished() -> void:
 
 
 func _update_key_hint() -> void:
-	if is_waiting and _current_selected_node().is_text_populated:
-		key_hint_node.show_hint(key_hint_node.Keys.NONE)
-		return
 	if last_key_pressed == Keys.LEFT:
 		key_hint_node.show_hint(key_hint_node.Keys.RIGHT)
 		return

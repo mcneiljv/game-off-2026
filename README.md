@@ -14,18 +14,9 @@ These actions need to exist in **Project > Project Settings > Input Map**:
 
 | Action       | Purpose            |
 |--------------|--------------------|
-| `move_left`  | Move left          |
-| `move_right` | Move right         |
-| `move_up`    | Move up            |
-| `move_down`  | Move down          |
-| `sprint`     | Hold to run faster |
-
-## Tunable Settings
-
-Set in the Inspector on the player node:
-
-- `walk_speed` (default 300)
-- `sprint_speed` (default 600)
+| `left_shift` | Progress dialog    |
+| `right_shift`| Progress dialog    |
+| `left_click` | Start game         |
 
 ## Tooling
 

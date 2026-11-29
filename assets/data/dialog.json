@@ -37,8 +37,7 @@
     "type": "typing",
     "text": "const MAX_RETRIES = 3;\nlet attempts = 0;\n\nasync function save(order) {\n  attempts++;\n  return await api.post(order);\n}",
     "sound": "MonsterTension1",
-    "closeness": 0.15,
-    "delay": 3.0
+    "closeness": 0.15
   },
   { "type": "dialog", "text": "What the hell was that?!" },
   { "type": "dialog", "text": "..." },
@@ -80,8 +79,7 @@
     "type": "typing",
     "text": "let bandwidth = 100;\n\nwhile (deadline > now) {\n  bandwidth--;\n}\n// bandwidth: 3\n// that can't be right",
     "sound": "MonsterTension2",
-    "closeness": 0.35,
-    "delay": 3.0
+    "closeness": 0.35
   },
   {
     "type": "dialog",
@@ -171,8 +169,7 @@
     "type": "typing",
     "text": "function whoIsThere() {\n  return null;\n}\nwhoIsThere();\nwhoIsThere();\n// null. it keeps returning null\n// something keeps returning",
     "sound": "MonsterTension3",
-    "closeness": 0.6,
-    "delay": 3.0
+    "closeness": 0.6
   },
   { "type": "dialog", "text": "Okay, what the actual hell is happening?!..." },
   { "type": "dialog", "text": "Now that I think about it..." },
@@ -217,8 +214,7 @@
     "type": "typing",
     "text": "// it is in the room\n// I can hear it breathing\n// in sync with my typing\n// so I will keep typing\nkeepTyping();\nkeepTyping();",
     "sound": "MonsterTension4",
-    "closeness": 0.85,
-    "delay": 3.0
+    "closeness": 0.85
   },
   { "type": "dialog", "text": "WOW!" },
   { "type": "dialog", "text": "I have to be going crazy!" },
@@ -241,8 +237,7 @@
     "type": "typing",
     "text": "// ALMOST DONE\n// ALMOST DONE\n// ALMOST DEAD\n\ngit push origin main --for",
     "sound": "MonsterTension5",
-    "closeness": 1.0,
-    "delay": 3.0
+    "closeness": 1.0
   },
   {
     "type": "dialog",
@@ -250,5 +245,10 @@
     "sound": "MobileBuzz",
     "closeness": 0.6
   },
-  { "type": "dialog", "text": "[color=red]You: Yes boss. :)[/color]" }
+  {
+    "type": "dialog",
+    "text": "[color=red]You: Yes boss. :)[/color]",
+    "sound": "MonsterEating",
+    "closeness": 1.0
+  }
 ]

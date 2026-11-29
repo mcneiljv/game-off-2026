@@ -8,8 +8,8 @@ enum GameState { TYPING, DIALOG, ENDING }
 enum Keys { NONE, LEFT, RIGHT }
 
 const ENDING_SCREEN = preload("uid://djf06t30qkb5k")
-const DIALOG_FINISHED: Color = Color("#468232")
-const DIALOG_WRITING: Color = Color("#819796")
+const DIALOG_FINISHED: Color = Color("#75a743")
+const DIALOG_WRITING: Color = Color("#202e37")
 
 @export var max_polyphony: int = 2
 
@@ -22,7 +22,7 @@ var selected_dialog_block: int = 0
 var dialog_dict: Dictionary = {}
 var is_waiting: bool = false
 
-@onready var dialog_box_node: PanelContainer = $DialogBox
+@onready var dialog_box_node: Sprite2D = $DialogBox
 @onready var dialog_label_node: Monitor = %DialogLabel
 @onready var monitor_text_node: Monitor = %MonitorText
 @onready var keyboard_click: AudioStreamPlayer = $KeyboardClick
@@ -118,7 +118,6 @@ func _play_block_sound() -> void:
 		return
 	var sound_path: String = dialog_dict.get("sound")
 	var closeness: float = dialog_dict.get("closeness", 0.4)
-	var delay: float = dialog_dict.get("delay", 0.0)
 
 	var sfx_audio_node: SFXAudio = get_node_or_null(sound_path)
 	if not sfx_audio_node:
@@ -126,8 +125,9 @@ func _play_block_sound() -> void:
 		return
 
 	is_waiting = true
-	if delay > 0.0:
-		await get_tree().create_timer(delay).timeout
+	if current_game_state == GameState.TYPING:
+		while not _current_selected_node().play_linked_sfx:
+			await get_tree().process_frame
 	sfx_audio_node.play_at_closeness(closeness)
 	if sfx_audio_node.playing:
 		await sfx_audio_node.finished
@@ -153,9 +153,6 @@ func _text_finished() -> void:
 
 
 func _update_key_hint() -> void:
-	if is_waiting and _current_selected_node().is_text_populated:
-		key_hint_node.show_hint(key_hint_node.Keys.NONE)
-		return
 	if last_key_pressed == Keys.LEFT:
 		key_hint_node.show_hint(key_hint_node.Keys.RIGHT)
 		return
